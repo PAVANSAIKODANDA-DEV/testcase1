@@ -1,0 +1,19 @@
+# Delivery Studio team: who works on this project and their role. Change it in the app (Team).
+members:
+  - email: pavansaikodanda-dev@users.noreply.github.com
+    name: PAVANSAIKODANDA-DEV
+    role: developer
+    status: joined
+    github: PAVANSAIKODANDA-DEV
+    git_email: pavansaikodanda@gmail.com
+    invited_by: pavansaikodanda
+    invited_at: 2026-12-18T07:55:09.728Z
+    joined_at: 2026-12-18T07:55:10.002Z
+    updated: 2026-12-18T07:55:10.002Z
+  - email: pavansaikodanda@gmail.com
+    name: pavansaikodanda
+    role: architect
+    status: joined
+    github: PAVANSAIKODANDA-DEV
+    joined_at: 2026-12-18T07:55:09.728Z
+    updated: 2026-12-18T07:55:09.728Z
