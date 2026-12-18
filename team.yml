@@ -1,5 +1,16 @@
 # Delivery Studio team: who works on this project and their role. Change it in the app (Team).
 members:
+  - email: pavan.puli@conscendo.io
+    name: Pavan sai
+    role: developer
+    status: invited
+    invited_by: pavansaikodanda
+    invited_at: 2026-12-18T07:56:28.175Z
+    updated: 2026-12-18T07:56:28.175Z
+    invite:
+      salt: 62fbbbaea2911041ae5dcfbe1ade341b
+      hash: 2b214ef0ba576b5ab3f559ea0847751e1aa6546e190c226b3bd6340b7dff0857
+      expires: 2027-01-01T07:56:28.284Z
   - email: pavansaikodanda-dev@users.noreply.github.com
     name: PAVANSAIKODANDA-DEV
     role: developer
