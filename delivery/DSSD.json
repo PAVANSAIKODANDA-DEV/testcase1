@@ -3,7 +3,7 @@
  "needs": 1,
  "app": "0.2.38",
  "version": 1,
- "updatedAt": "2026-12-24T09:20:19.719Z",
+ "updatedAt": "2026-12-24T09:24:07.754Z",
  "updatedBy": "PAVANSAIKODANDA-DEV",
  "project": {
   "id": "dssdotest",
@@ -28,7 +28,9 @@
     "id": "qa",
     "name": "QA",
     "kind": "qa",
-    "branch": "qa"
+    "branch": "qa",
+    "username": "pavansaikodanda@sdo.org.sit",
+    "alias": "DSSDOSIT"
    },
    {
     "id": "uat",
@@ -113,6 +115,11 @@
    }
   },
   "activity": [
+   {
+    "at": "2026-12-24T09:24:07.723Z",
+    "who": "pavansaikodanda",
+    "text": "Connected DSSDOSIT as the QA org"
+   },
    {
     "at": "2026-12-24T09:20:19.698Z",
     "who": "pavansaikodanda",
