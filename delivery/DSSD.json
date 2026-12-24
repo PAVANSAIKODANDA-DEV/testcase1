@@ -1,0 +1,218 @@
+{
+ "format": 4,
+ "needs": 1,
+ "app": "0.2.38",
+ "version": 1,
+ "updatedAt": "2026-12-24T09:17:15.717Z",
+ "updatedBy": "PAVANSAIKODANDA-DEV",
+ "project": {
+  "id": "dssdotest",
+  "name": "DSSDOTest",
+  "code": "DSSD",
+  "about": "sales org",
+  "owner": {
+   "name": "pavansaikodanda",
+   "email": "pavansaikodanda@gmail.com",
+   "github": "PAVANSAIKODANDA-DEV"
+  },
+  "stages": [
+   {
+    "id": "dev",
+    "name": "Dev",
+    "kind": "dev",
+    "branch": "dev"
+   },
+   {
+    "id": "qa",
+    "name": "QA",
+    "kind": "qa",
+    "branch": "qa"
+   },
+   {
+    "id": "uat",
+    "name": "UAT",
+    "kind": "uat",
+    "branch": "uat"
+   },
+   {
+    "id": "production",
+    "name": "Production",
+    "kind": "prod",
+    "branch": "main",
+    "username": "pavansaikodanda@sdo.org",
+    "alias": "DSSDOPROD"
+   }
+  ],
+  "repo": "PAVANSAIKODANDA-DEV/testcase1",
+  "createdAt": "2026-12-24T09:15:33.482Z"
+ },
+ "access": {
+  "members": [
+   {
+    "name": "pavansaikodanda",
+    "email": "pavansaikodanda@gmail.com",
+    "github": "PAVANSAIKODANDA-DEV",
+    "role": "admin",
+    "owner": true
+   }
+  ],
+  "matrix": {
+   "admin": {
+    "pipeline": "edit",
+    "code": "edit",
+    "testing": "edit",
+    "tracker": "edit",
+    "review": "edit",
+    "releases": "edit",
+    "team": "edit",
+    "deploy:dev": "edit",
+    "deploy:qa": "edit",
+    "deploy:uat": "edit",
+    "deploy:production": "edit"
+   },
+   "architect": {
+    "pipeline": "edit",
+    "code": "view",
+    "testing": "view",
+    "tracker": "edit",
+    "review": "edit",
+    "releases": "view",
+    "team": "view",
+    "deploy:dev": "edit",
+    "deploy:qa": "view",
+    "deploy:uat": "view",
+    "deploy:production": "view"
+   },
+   "developer": {
+    "pipeline": "none",
+    "code": "edit",
+    "testing": "view",
+    "tracker": "edit",
+    "review": "edit",
+    "releases": "view",
+    "team": "none",
+    "deploy:dev": "edit",
+    "deploy:qa": "none",
+    "deploy:uat": "none",
+    "deploy:production": "none"
+   },
+   "tester": {
+    "pipeline": "none",
+    "code": "none",
+    "testing": "edit",
+    "tracker": "edit",
+    "review": "view",
+    "releases": "none",
+    "team": "none",
+    "deploy:dev": "none",
+    "deploy:qa": "view",
+    "deploy:uat": "view",
+    "deploy:production": "none"
+   }
+  },
+  "activity": [
+   {
+    "at": "2026-12-24T09:17:15.680Z",
+    "who": "pavansaikodanda",
+    "text": "Shared the project through PAVANSAIKODANDA-DEV/testcase1"
+   },
+   {
+    "at": "2026-12-24T09:17:15.629Z",
+    "who": "pavansaikodanda",
+    "text": "Connected DSSDOPROD as the Production org"
+   },
+   {
+    "at": "2026-12-24T09:15:54.979Z",
+    "who": "pavansaikodanda",
+    "text": "Responsibilities agreed: Dev: deploys approved by Admins, Architects and Developers. QA: deploys approved by Admins. UAT: deploys approved by Admins. Production: deploys approved by Admins. Production changes are answered for by Admins."
+   },
+   {
+    "at": "2026-12-24T09:15:33.482Z",
+    "who": "pavansaikodanda",
+    "text": "Created the project with Dev, QA, UAT, Production"
+   }
+  ],
+  "policy": {
+   "account": {
+    "required": false,
+    "allowApi": false
+   },
+   "autoMode": {
+    "locked": false,
+    "people": {}
+   },
+   "agentOrgs": {
+    "admin": {
+     "dev": true,
+     "qa": true,
+     "uat": true,
+     "production": false
+    },
+    "architect": {
+     "dev": true,
+     "qa": false,
+     "uat": false,
+     "production": false
+    },
+    "developer": {
+     "dev": true,
+     "qa": false,
+     "uat": false,
+     "production": false
+    },
+    "tester": {
+     "dev": false,
+     "qa": true,
+     "uat": false,
+     "production": false
+    }
+   },
+   "githubOrg": {
+    "required": false,
+    "org": ""
+   },
+   "responsibilities": {
+    "set": true,
+    "stages": {
+     "dev": {
+      "approvers": [
+       "role:admin",
+       "role:architect",
+       "role:developer"
+      ]
+     },
+     "qa": {
+      "approvers": [
+       "role:admin"
+      ]
+     },
+     "uat": {
+      "approvers": [
+       "role:admin"
+      ]
+     },
+     "production": {
+      "approvers": [
+       "role:admin"
+      ]
+     }
+    },
+    "production": {
+     "answerable": [
+      "role:admin"
+     ]
+    },
+    "agreement": "",
+    "updatedAt": "2026-12-24T09:15:54.975Z",
+    "updatedBy": "pavansaikodanda (@PAVANSAIKODANDA-DEV)"
+   },
+   "addons": {
+    "ci": {
+     "on": false,
+     "signIn": "token",
+     "organization": ""
+    }
+   }
+  }
+ }
+}
