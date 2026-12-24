@@ -3,7 +3,7 @@
  "needs": 1,
  "app": "0.2.38",
  "version": 1,
- "updatedAt": "2026-12-24T09:17:15.717Z",
+ "updatedAt": "2026-12-24T09:20:19.719Z",
  "updatedBy": "PAVANSAIKODANDA-DEV",
  "project": {
   "id": "dssdotest",
@@ -20,7 +20,9 @@
     "id": "dev",
     "name": "Dev",
     "kind": "dev",
-    "branch": "dev"
+    "branch": "dev",
+    "username": "pavansaikodanda@sdo.org.devds",
+    "alias": "DSSDODev"
    },
    {
     "id": "qa",
@@ -111,6 +113,11 @@
    }
   },
   "activity": [
+   {
+    "at": "2026-12-24T09:20:19.698Z",
+    "who": "pavansaikodanda",
+    "text": "Connected DSSDODev as the Dev org"
+   },
    {
     "at": "2026-12-24T09:17:15.680Z",
     "who": "pavansaikodanda",
